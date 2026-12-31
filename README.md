@@ -13,6 +13,10 @@
 
 ### ⬇️ [Download MindMap.html](https://github.com/azizrahaman/sahaj-mind-map/releases/latest) — open it in your browser, that's all.
 
+![Sahaj Mind Map — fictional demo](docs/screenshot.png)
+
+*Fictional demo illustration — no real case data.*
+
 </div>
 
 ---
