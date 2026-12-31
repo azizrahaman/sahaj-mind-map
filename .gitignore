@@ -1,0 +1,7 @@
+# Case data must never be committed
+*.mindmap
+*.mindmap.bak
+*.json
+!package.json
+.DS_Store
+Thumbs.db
